@@ -1,0 +1,79 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "HaiPower Cloud - Account Login",
+        "description": "Select your HaiPower Cloud server and enter your account credentials.",
+        "data": {
+          "server_url": "Server",
+          "username": "Email / Username",
+          "password": "Password"
+        }
+      },
+      "custom_server": {
+        "title": "HaiPower Cloud - Custom Server",
+        "description": "Enter your custom HaiPower Cloud HTTPS server address.",
+        "data": {
+          "custom_server_url": "Server URL"
+        },
+        "data_description": {
+          "custom_server_url": "Must use a valid HTTPS server address."
+        }
+      },
+      "device": {
+        "title": "HaiPower Cloud - Select Inverter & Model Profile",
+        "description": "Select your inverter, assign a custom name, and choose the model profile (Auto-Detect, specific inverter group, Full mode, or Basic mode):",
+        "data": {
+          "dsn": "Select Inverter (DSN)",
+          "device_name": "Custom Inverter Name",
+          "entity_mode": "Model Profile / Entity Mode",
+          "scan_interval": "Cloud polling interval in seconds (default: 30s)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reauthenticate HaiPower Cloud",
+        "description": "Authentication failed for {username}. Verify the server and enter your updated password.",
+        "data": {
+          "server_url": "Server",
+          "username": "Email / Username",
+          "password": "Password"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure HaiPower Cloud",
+        "description": "Update the HaiPower Cloud server or credentials for {username}. Leave password blank to keep the existing password.",
+        "data": {
+          "server_url": "Server",
+          "username": "Email / Username",
+          "password": "Password (optional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid username or password for the selected HaiPower Cloud server.",
+      "cannot_connect": "Could not connect to the selected HaiPower Cloud server.",
+      "custom_url_required": "Enter a custom HTTPS server address.",
+      "invalid_server_url": "Enter a valid HTTPS server address using a secure HTTPS scheme.",
+      "no_devices_found": "No solar inverters found associated with this account.",
+      "unknown": "Unexpected error occurred during authentication."
+    },
+    "abort": {
+      "already_configured": "This inverter is already configured in Home Assistant.",
+      "reauth_successful": "Re-authentication was successful.",
+      "reconfigure_successful": "Reconfiguration was successful.",
+      "wrong_account": "This HaiPower Cloud account does not contain the configured inverter. Please reauthenticate with the original account."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "HaiPower Cloud Configuration",
+        "description": "Configure model profile, entity exposure mode, and cloud polling interval:",
+        "data": {
+          "entity_mode": "Model Profile / Entity Mode",
+          "scan_interval": "Cloud polling interval in seconds (10 - 300)"
+        }
+      }
+    }
+  }
+}
