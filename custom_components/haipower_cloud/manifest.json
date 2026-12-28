@@ -1,0 +1,17 @@
+{
+  "domain": "haipower_cloud",
+  "name": "HaiPower Cloud",
+  "categories": [
+    "energy.solar_batteries"
+  ],
+  "codeowners": [
+    "@usera0519"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/usera0519/ha-haipower-cloud",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/usera0519/ha-haipower-cloud/issues",
+  "requirements": [],
+  "version": "v0.3.5"
+}
